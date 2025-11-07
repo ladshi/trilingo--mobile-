@@ -202,6 +202,7 @@ const styles = StyleSheet.create({
   rightIcon: {
     flex: 1,
     alignItems: 'flex-end',
+    marginTop: 10,
   },
   gradientBackground: {
     flex: 1,
